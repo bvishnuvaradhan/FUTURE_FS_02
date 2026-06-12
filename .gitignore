@@ -1,0 +1,24 @@
+# Node dependencies
+node_modules/
+npm-debug.log*
+
+# Environment secrets
+.env
+.env.local
+.env.development.local
+.env.production.local
+
+# Production builds
+dist/
+build/
+
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# IDE & Editor files
+.vscode/
+.idea/
+*.suo
+*.swp
+*.local
