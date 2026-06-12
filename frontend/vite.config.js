@@ -7,8 +7,9 @@ export default defineConfig({
   server: {
     port: 3000,
     proxy: {
-      '/api': {
+      '/_/backend': {
         target: 'http://localhost:5000',
+        rewrite: (path) => path.replace(/^\/_\/backend/, ''),
         changeOrigin: true,
         secure: false,
       }
